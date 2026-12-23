@@ -1,4 +1,10 @@
-/.idea
-/package-lock.json
-/node_modules
-flat.txt
+.idea
+.DS_Store
+node_modules
+
+# ioBroker dev-server
+.dev-server/
+
+# ioBroker release script
+.commitinfo
+.commitmessage

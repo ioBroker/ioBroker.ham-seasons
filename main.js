@@ -1,12 +1,15 @@
-/* jshint -W097 */
-/* jshint strict: false */
-/* jslint node: true */
-/* jslint esversion: 6 */
 'use strict';
 
-const IOB_HB = require(require.resolve('iobroker.ham'));
-const pack = require('./io-package.json');
-IOB_HB({
-    name: pack.common.name,
-    exitAfter: 10000
+const startHam = require('iobroker.ham');
+const { common } = require('./io-package.json');
+
+const adapter = startHam({ name: common.name, exitAfter: 10000 });
+
+// Instances created before version 2.0.0 have the platform name of homebridge-seasons 1
+adapter.prependListener('ready', () => {
+    for (const platform of adapter.config.wrapperConfig?.platforms ?? []) {
+        if (platform.platform === 'Seasons') {
+            platform.platform = 'Homebridge Seasons';
+        }
+    }
 });

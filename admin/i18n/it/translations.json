@@ -1,9 +1,7 @@
 {
-    "Display season as": "Mostra stagione come",
     "hemisphere": "Emisfero",
-    "name": "nome",
-    "name and number": "nome e numero",
-    "north": "nord",
-    "number": "numero",
-    "south": "a sud"
+    "north": "Nord",
+    "south": "Sud",
+    "useAstronomicCalendar": "Usa il calendario astronomico",
+    "useAstronomicCalendar help": "Le stagioni iniziano con gli equinozi e i solstizi. Altrimenti iniziano il primo giorno di marzo, giugno, settembre e dicembre. L'emisfero viene usato solo con il calendario astronomico, altrimenti valgono le stagioni dell'emisfero nord."
 }

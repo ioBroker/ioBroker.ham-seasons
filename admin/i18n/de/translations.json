@@ -1,9 +1,7 @@
 {
-    "Display season as": "Saison anzeigen als",
-    "hemisphere": "Hemisphäre",
-    "name": "Name",
-    "name and number": "Name und Nummer",
+    "hemisphere": "Erdhalbkugel",
     "north": "Nord",
-    "number": "Nummer",
-    "south": "Süden"
+    "south": "Süd",
+    "useAstronomicCalendar": "Astronomischen Kalender verwenden",
+    "useAstronomicCalendar help": "Die Jahreszeiten beginnen mit den Tagundnachtgleichen und Sonnenwenden. Sonst beginnen sie am ersten Tag im März, Juni, September und Dezember. Die Erdhalbkugel wird nur mit dem astronomischen Kalender verwendet, sonst gelten die Jahreszeiten der Nordhalbkugel."
 }

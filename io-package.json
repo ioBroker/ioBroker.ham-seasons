@@ -88,7 +88,6 @@
         "zh-cn": "homebridge版本更新"
       }
     },
-    "title": "Homebridge accessories manager Seasons Plugin",
     "titleLang": {
       "en": "Homebridge accessories manager Seasons Plugin",
       "de": "Homebridge accessories manager Seasons Plugin",
@@ -99,7 +98,8 @@
       "it": "Homebridge accessories manager Seasons Plugin",
       "es": "Homebridge accessories manager Seasons Plugin",
       "pl": "Menedżer akcesoriów Homebridge Wtyczka Seasons",
-      "zh-cn": "Homebridge 配件经理 Seasons 插件"
+      "zh-cn": "Homebridge 配件经理 Seasons 插件",
+      "uk": "Менеджер аксесуарів Homebridge, плагін Seasons"
     },
     "desc": {
       "en": "ioBroker Homebridge Seasons Plugin Adapter",
@@ -111,17 +111,16 @@
       "it": "Adattatore plug-in Homebridge Seasons di ioBroker",
       "es": "Adaptador de adaptador de estación ioBroker Homebridge Seasons",
       "pl": "ioBroker Homebridge Seasons Plugin Adapter",
-      "zh-cn": "ioBroker Homebridge Seasons 插件适配器"
+      "zh-cn": "ioBroker Homebridge Seasons 插件适配器",
+      "uk": "Адаптер ioBroker для плагіна Homebridge Seasons"
     },
     "authors": [
       "bluefox <dogafox@gmail.com>"
     ],
-    "license": "MIT",
     "platform": "Javascript/Node.js",
     "mode": "schedule",
     "schedule": "0 0 * * *",
     "icon": "ham-seasons.png",
-    "materialize": true,
     "enabled": true,
     "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.ham-seasons/master/admin/ham-seasons.png",
     "keywords": [
@@ -133,12 +132,68 @@
     "type": "general",
     "dependencies": [
       {
-        "js-controller": ">=2.0.0"
+        "js-controller": ">=6.0.11"
       }
     ],
     "tier": 2,
     "connectionType": "local",
-    "dataSource": "push"
+    "dataSource": "push",
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "compact": false,
+    "stopTimeout": 5000,
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.17"
+      }
+    ],
+    "adminUI": {
+      "config": "json"
+    },
+    "messages": [
+      {
+        "condition": {
+          "operand": "and",
+          "rules": [
+            "oldVersion<2.0.0",
+            "newVersion>=2.0.0"
+          ]
+        },
+        "title": {
+          "en": "New states",
+          "de": "Neue Datenpunkte",
+          "ru": "Новые состояния",
+          "pt": "Novos estados",
+          "nl": "Nieuwe datapunten",
+          "fr": "Nouveaux états",
+          "it": "Nuovi stati",
+          "es": "Nuevos estados",
+          "pl": "Nowe stany",
+          "uk": "Нові стани",
+          "zh-cn": "新的状态"
+        },
+        "text": {
+          "en": "This version uses Homebridge 2 and version 2 of the plugin homebridge-seasons. There is now one contact sensor for each season instead of one state with the number and one with the name of the season. Please adapt your scripts and visualizations. The old states are not updated anymore and can be deleted.",
+          "de": "Diese Version verwendet Homebridge 2 und Version 2 des Plugins homebridge-seasons. Es gibt jetzt einen Kontaktsensor für jede Jahreszeit statt je eines Datenpunkts mit der Nummer und dem Namen der Jahreszeit. Bitte Skripte und Visualisierungen anpassen. Die alten Datenpunkte werden nicht mehr aktualisiert und können gelöscht werden.",
+          "ru": "Эта версия использует Homebridge 2 и версию 2 плагина homebridge-seasons. Теперь для каждого времени года есть свой контактный датчик вместо состояний с номером и названием времени года. Пожалуйста, измените свои скрипты и визуализации. Старые состояния больше не обновляются, их можно удалить.",
+          "pt": "Esta versão usa o Homebridge 2 e a versão 2 do plugin homebridge-seasons. Existe agora um sensor de contacto para cada estação em vez de um estado com o número e outro com o nome da estação. Adapte os seus scripts e visualizações. Os estados antigos já não são atualizados e podem ser eliminados.",
+          "nl": "Deze versie gebruikt Homebridge 2 en versie 2 van de plugin homebridge-seasons. Er is nu één contactsensor per seizoen in plaats van een datapunt met het nummer en een met de naam van het seizoen. Pas je scripts en visualisaties aan. De oude datapunten worden niet meer bijgewerkt en kunnen worden verwijderd.",
+          "fr": "Cette version utilise Homebridge 2 et la version 2 du plugin homebridge-seasons. Il y a maintenant un capteur de contact par saison au lieu d'un état avec le numéro et d'un autre avec le nom de la saison. Veuillez adapter vos scripts et visualisations. Les anciens états ne sont plus mis à jour et peuvent être supprimés.",
+          "it": "Questa versione usa Homebridge 2 e la versione 2 del plugin homebridge-seasons. Ora c'è un sensore di contatto per ogni stagione invece di uno stato con il numero e uno con il nome della stagione. Adatta i tuoi script e le visualizzazioni. I vecchi stati non vengono più aggiornati e possono essere eliminati.",
+          "es": "Esta versión utiliza Homebridge 2 y la versión 2 del plugin homebridge-seasons. Ahora hay un sensor de contacto por estación en lugar de un estado con el número y otro con el nombre de la estación. Adapte sus scripts y visualizaciones. Los estados antiguos ya no se actualizan y se pueden eliminar.",
+          "pl": "Ta wersja używa Homebridge 2 i wersji 2 wtyczki homebridge-seasons. Teraz dla każdej pory roku jest osobny czujnik kontaktowy zamiast stanu z numerem i stanu z nazwą pory roku. Dostosuj swoje skrypty i wizualizacje. Stare stany nie są już aktualizowane i można je usunąć.",
+          "uk": "Ця версія використовує Homebridge 2 і версію 2 плагіна homebridge-seasons. Тепер для кожної пори року є окремий контактний датчик замість станів з номером і назвою пори року. Змініть свої скрипти та візуалізації. Старі стани більше не оновлюються, їх можна видалити.",
+          "zh-cn": "此版本使用 Homebridge 2 和 homebridge-seasons 插件的第 2 版。现在每个季节都有一个接触传感器，不再使用包含季节编号和名称的状态。请调整您的脚本和可视化。旧状态不再更新，可以删除。"
+        },
+        "level": "warn",
+        "buttons": [
+          "agree",
+          "cancel"
+        ]
+      }
+    ]
   },
   "native": {
     "ignoreInfoAccessoryServices": true,
@@ -147,11 +202,10 @@
       "accessories": [],
       "platforms": [
         {
-          "platform": "Seasons",
+          "platform": "Homebridge Seasons",
           "name": "Seasons",
-          "calendar": "meteorologic",
           "hemisphere": "north",
-          "display": "both"
+          "useAstronomicCalendar": false
         }
       ]
     }

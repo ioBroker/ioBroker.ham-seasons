@@ -1,9 +1,7 @@
 {
-    "Display season as": "Toon seizoen als",
     "hemisphere": "Halfrond",
-    "name": "naam",
-    "name and number": "naam en nummer",
-    "north": "noorden",
-    "number": "nummer",
-    "south": "zuiden"
+    "north": "Noord",
+    "south": "Zuid",
+    "useAstronomicCalendar": "Astronomische kalender gebruiken",
+    "useAstronomicCalendar help": "De seizoenen beginnen bij de equinoxen en zonnewendes. Anders beginnen ze op de eerste dag van maart, juni, september en december. Het halfrond wordt alleen met de astronomische kalender gebruikt, anders gelden de seizoenen van het noordelijk halfrond."
 }
