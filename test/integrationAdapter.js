@@ -8,8 +8,11 @@ const { native } = require('../io-package.json');
 
 const ID = 'system.adapter.ham-seasons.0';
 const SEASONS = ['Winter', 'Spring', 'Summer', 'Fall'];
-/** HomeKit value of the contact sensor of the current season */
+/** HomeKit values of the contact sensors, "not detected" is the current season */
+const CONTACT_DETECTED = 0;
 const CONTACT_NOT_DETECTED = 1;
+/** the adapter ends itself after `exitAfter` */
+const ALLOWED_EXIT_CODES = [0, 11];
 
 async function getActiveSeasons(harness) {
     const active = [];
@@ -23,14 +26,15 @@ async function getActiveSeasons(harness) {
         assert.ok(state, `${id} does not exist`);
         if (state.val === CONTACT_NOT_DETECTED) {
             active.push(season);
+        } else {
+            assert.strictEqual(state.val, CONTACT_DETECTED, id);
         }
     }
     return active;
 }
 
 tests.integration(path.join(__dirname, '..'), {
-    // the adapter ends itself after `exitAfter`
-    allowedExitCodes: [0, 11],
+    allowedExitCodes: ALLOWED_EXIT_CODES,
     defineAdditionalTests({ suite }) {
         const currentSeason = SEASONS[Math.floor(((new Date().getMonth() + 1) % 12) / 3)];
 
@@ -44,6 +48,7 @@ tests.integration(path.join(__dirname, '..'), {
                     await delay(500);
                 }
                 assert.ok(harness.didAdapterStop(), 'The adapter must end after `exitAfter`');
+                assert.ok(ALLOWED_EXIT_CODES.includes(harness.adapterExit), `Exit code ${harness.adapterExit}`);
             });
         });
 
