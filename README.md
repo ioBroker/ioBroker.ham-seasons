@@ -43,7 +43,7 @@ This adapter is prove of concept for homebridge wrapper.
 ### **WORK IN PROGRESS**
 - (@Apollon77) BREAKING: Node.js 22 (>= 22.20), 24 or 26 is required, also js-controller >= 6.0.11 and Admin >= 7.6.17
 - (@Apollon77) BREAKING: Homebridge 2 (adapter ham 6) and homebridge-seasons 2 are used. There is one contact sensor for each season instead of the states with the number and the name of the season. The old states are not updated anymore and can be deleted.
-- (@Apollon77) The astronomic calendar can be selected in the settings
+- (@Apollon77) The astronomic calendar can be selected in the settings. If you had set `calendar` to `astronomic` manually in the instance object, please select it again.
 - (@Apollon77) The settings dialog uses JsonConfig
 - (@Apollon77) Added the Ukrainian translation
 
