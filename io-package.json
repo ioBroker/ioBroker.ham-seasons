@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "ham-seasons",
-    "version": "1.2.2",
+    "version": "2.0.0",
     "news": {
+      "2.0.0": {
+        "en": "BREAKING: Node.js 22 (>= 22.20), 24 or 26 is required, also js-controller >= 6.0.11 and Admin >= 7.6.17\nBREAKING: Homebridge 2 (adapter ham 6) and homebridge-seasons 2 are used. There is one contact sensor for each season instead of the states with the number and the name of the season. The old states are not updated anymore and can be deleted.\nThe astronomic calendar can be selected in the settings. If you had set `calendar` to `astronomic` manually in the instance object, please select it again.\nThe settings dialog uses JsonConfig\nAdded the Ukrainian translation",
+        "de": "AKTUELL: Node.js 22 (>= 22.20), 24 oder 26 ist nötig, auch js-controller >= 6.0.11 und Admin >= 7.6.17\nAKTUELL: Homebridge 2 (Adapter Ham 6) und Homebridge Seasons 2 sind im Einsatz. Es gibt einen Kontaktsensor für jede Saison statt der Staaten mit der Nummer und dem Namen. Die alten Staaten sind veraltet und löschbar.\nDer Sternkalender ist in den Einstellungen wählbar. Wenn Sie im Instanzobjekt „Kalender“ manuell auf „astronomisch“ gesetzt haben, wählen Sie es erneut.\nDer Einstelldialog nutzt JSONConfig\nUkrainische Übersetzung hinzugefügt",
+        "ru": "ВАЖНО! Требуется файл Node.js 22 (>= 22.20), 24 или 26, а также js-контроллер >= 6.0.11 и администратор >= 7.6.17\nВАЖНО: используются Homebridge 2 (адаптер ham 6) и homebridge-seasons 2. Вместо штатов с номером и названием сезона на каждый сезон приходится один контактный датчик. Старые штаты больше не обновляются и могут быть удалены.\nАстрономический календарь можно выбрать в настройках. Если вы вручную присвоили для параметра «календарь» значение «астрономический» в объекте-экземпляре, выберите его снова.\nВ диалоговом окне настроек используется JSONConfig\nДобавлен украинский перевод",
+        "pt": "BREAKING: Node.js 22 (>= 22.20), 24 ou 26, também js-controller >= 6.0.11 e Admin >= 7.6.17\nAVISO: Homebridge 2 (adaptador ham 6) e homebridge-seasons 2 são usados. Há um sensor de contato para cada estação em vez dos estados com o número e o nome da temporada. O estado antigo não é mais atualizado e excluído.\nSelecione o calendário astronômico nas opções. Se você definiu `calendar` como `astronômico` manualmente no objeto, selecione-o novamente.\nO diálogo de ajustes usa JSONConfig\nAdiantou a tradução ucraniana",
+        "nl": "BREAKING: Node.js 22 (>= 22,20), 24 of 26 is vereist, ook js-controller >= 6.0.11 en Admin >= 7.6.17\nBREAKING: Homebridge 2 (adapterham 6) en homebridge-season 2 worden gebruikt. Er is één contactsensor voor elk seizoen in plaats van de staten met het nummer en de naam van het seizoen. De oude staten worden niet meer bijgewerkt en kunnen worden verwijderd.\nDe astronomische kalender kan worden geselecteerd in de instellingen. Als u `kalender` handmatig op `astronomisch` had ingesteld in het instantieobject, selecteer het dan opnieuw.\nDe instellingendialoog maakt gebruik van JSONConfig\nDe Oekraïense vertaling toegevoegd",
+        "fr": "BREAKING : Node.js 22 (>= 22,20), 24 ou 26 est requis, ainsi que js-controller >= 6.0.11 et Admin >= 7.6.17\nRUPTURE : Homebridge 2 (adaptateur Ham 6) et Homebridge-Seasons 2 sont utilisés. Il y a un capteur de contact par saison au lieu des États-Unis avec le numéro et le nom de la saison. Les anciens états ne sont plus mis à jour et peuvent être supprimés.\nLe calendrier astronomique peut être sélectionné. Si vous avez réglé « calendrier » sur « astronomique » manuellement dans l'objet de l'instance, sélectionnez-le à nouveau.\nLa boîte de dialogue utilise JSONConfig\nAjout de la traduction en ukrainien",
+        "it": "ULTIMAMENTE: Node.js 22 (22.20), 24 o 26 è richiesto, anche js-controller >= 6.0.11 e Admin >= 7.6.17\nULTIM'ORA: Si usano Homebridge 2 (adapter ham 6) e Homebridge-season 2. C'è un sensore di contatto per ogni stagione invece degli stati con il numero e il nome. I vecchi stati non sono più aggiornati e cancellabili.\nIl calendario astronomico è nelle impostazioni. Se ha impostato manualmente `calendar` su `astronomic` nell'oggetto istanza, lo selezioni di nuovo.\nLe impostazioni usa JSONConfig\nAggiunta la traduzione ucraina",
+        "es": "ÚLTIMA HORA: Node.js 22 (>= 22,20), se necesitan 24 o 26, también js-controller >= 6.0.11 y Admin >= 7.6.17\nÚLTIMA HORA: Se utilizan Homebridge 2 (adaptador ham 6) y Homebridge-Seasons 2. Hay un sensor de contacto para cada estación en lugar de los estados con el número y el nombre de la estación. Los estados antiguos ya no se actualizan y se pueden borrar.\nEl calendario astronómico se selecciona en los ajustes. Si ha puesto «calendario» en «astronómico» manualmente en el objeto de instancia, vuelva a seleccionarlo.\nEl cuadro de ajustes usa JsonConfig\nAñadió la traducción al ucraniano",
+        "pl": "BREAKING: Node.js 22 (>= 22.20), 24 lub 26 jest wymagany, także js-controller >= 6.0.11 i Admin >= 7.6.17\nPRZERWA: Używane są Homebridge 2 (szynka adaptera 6) i homebridge-sezony 2. Istnieje jeden czujnik kontaktowy dla każdego sezonu zamiast stanów z numerem i nazwą sezonu. Stare stany nie są już aktualizowane i można je usunąć.\nKalendarz astronomiczny można wybrać w ustawieniach. Jeśli ustawiłeś „kalendarz” na „astronomiczny” ręcznie w obiekcie instancji, wybierz go ponownie.\nOkno dialogowe ustawień używa JSONConfig\nDodano tłumaczenie ukraińskie",
+        "uk": "ПОРУШЕННЯ: Node.js 22 (> = 22.20), 24 або 26 обов'язковий, також js-контролер> = 6.0.11 та Адміністратор > = 7.6.17\nЛАМКА: Використовуються Homebridge 2 (адаптер шинка 6) та Homebridge-сезони 2. Є один датчик контакту для кожного сезону замість штатів з номером і назвою сезону. Старі стани більше не оновлюються і можуть бути видалені.\nАстрономічний календар можна вибрати в налаштуваннях. Якщо ви встановили `calendar` на `astronomic` вручну в об'єкті екземпляра, будь ласка, виберіть його ще раз.\nДіалогове вікно налаштувань використовує JSONConfig\nДодано український переклад",
+        "zh-cn": "中断：Node.js 22 (>= 22.20)、24 或 26 是必填项，还有 js-controller >= 6.0.11 和管理员 >= 7.6.17\nBREAKING：使用 Homebridge 2（适配器 ham 6）和 homebridge-seasons 2。每个季节都有一个接触传感器，而不是每个州的季节编号和名称。旧状态不再更新，可以删除。\n可以在设置中选择天文日历。如果您在实例对象中手动将 “日历” 设置为 “天文学”，请再次选择它。\n设置对话框使用 JsonConfig\n添加了乌克兰语翻译"
+      },
       "1.2.2": {
         "en": "update to latest ham version",
         "de": "aktualisierung der neuesten ham-version",
@@ -74,18 +87,6 @@
         "es": "ROMPIENDO: Nodejs 10.17.0+ necesario como versión mínima\nVersión de Homebridge y dependencias actualizadas",
         "pl": "PRZEŁOM: Nodejs 10.17.0+ potrzebny jako wersja minimalna\nZaktualizowano wersję i zależności homebridge",
         "zh-cn": "BREAKING：最低版本需要Nodejs 10.17.0+\nhomebridge版本和依赖项已更新"
-      },
-      "1.0.1": {
-        "en": "homebridge version updated",
-        "de": "Homebridge-Version aktualisiert",
-        "ru": "обновлена версия homebridge",
-        "pt": "versão homebridge atualizada",
-        "nl": "Homebridge-versie bijgewerkt",
-        "fr": "version de homebridge mise à jour",
-        "it": "versione di homebridge aggiornata",
-        "es": "versión homebridge actualizada",
-        "pl": "zaktualizowana wersja homebridge",
-        "zh-cn": "homebridge版本更新"
       }
     },
     "titleLang": {
