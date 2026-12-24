@@ -1,9 +1,7 @@
 {
-    "Display season as": "Afficher la saison en tant que",
     "hemisphere": "Hémisphère",
-    "name": "nom",
-    "name and number": "nom et numéro",
-    "north": "nord",
-    "number": "nombre",
-    "south": "sud"
+    "north": "Nord",
+    "south": "Sud",
+    "useAstronomicCalendar": "Utiliser le calendrier astronomique",
+    "useAstronomicCalendar help": "Les saisons commencent aux équinoxes et aux solstices. Sinon, elles commencent le premier jour de mars, juin, septembre et décembre. L'hémisphère n'est utilisé qu'avec le calendrier astronomique, sinon les saisons de l'hémisphère nord sont utilisées."
 }

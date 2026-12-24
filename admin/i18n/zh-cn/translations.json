@@ -1,9 +1,7 @@
 {
-    "Display season as": "显示季节为",
     "hemisphere": "半球",
-    "name": "姓名",
-    "name and number": "姓名和号码",
-    "north": "北",
-    "number": "数字",
-    "south": "南"
+    "north": "北半球",
+    "south": "南半球",
+    "useAstronomicCalendar": "使用天文历法",
+    "useAstronomicCalendar help": "季节从春分、夏至、秋分和冬至开始。否则从三月、六月、九月和十二月的第一天开始。半球仅用于天文历法，否则使用北半球的季节。"
 }

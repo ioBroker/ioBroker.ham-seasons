@@ -1,9 +1,7 @@
 {
-    "Display season as": "Display season as",
-    "hemisphere": "hemisphere",
-    "name": "name",
-    "name and number": "name and number",
-    "north": "north",
-    "number": "number",
-    "south": "south"
+    "hemisphere": "Hemisphere",
+    "north": "North",
+    "south": "South",
+    "useAstronomicCalendar": "Use the astronomic calendar",
+    "useAstronomicCalendar help": "The seasons start at the equinoxes and solstices. Otherwise they start on the first day of March, June, September and December. The hemisphere is only used with the astronomic calendar, otherwise the seasons of the northern hemisphere are used."
 }

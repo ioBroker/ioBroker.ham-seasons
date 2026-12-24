@@ -1,0 +1,54 @@
+{
+  "i18n": true,
+  "type": "panel",
+  "items": {
+    "_logo": {
+      "type": "staticImage",
+      "src": "ham-seasons.png",
+      "style": {
+        "maxWidth": 100,
+        "height": "auto"
+      },
+      "newLine": true,
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "wrapperConfig.platforms.0.useAstronomicCalendar": {
+      "newLine": true,
+      "type": "checkbox",
+      "label": "useAstronomicCalendar",
+      "help": "useAstronomicCalendar help",
+      "default": false,
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "wrapperConfig.platforms.0.hemisphere": {
+      "newLine": true,
+      "type": "select",
+      "label": "hemisphere",
+      "options": [
+        {
+          "label": "north",
+          "value": "north"
+        },
+        {
+          "label": "south",
+          "value": "south"
+        }
+      ],
+      "default": "north",
+      "hidden": "!data.wrapperConfig?.platforms?.[0]?.useAstronomicCalendar",
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 4,
+      "xl": 4
+    }
+  }
+}

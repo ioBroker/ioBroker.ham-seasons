@@ -1,9 +1,7 @@
 {
-    "Display season as": "Wyświetl sezon jako",
-    "hemisphere": "półkula",
-    "name": "nazwa",
-    "name and number": "imię i nazwisko",
-    "north": "północ",
-    "number": "numer",
-    "south": "południe"
+    "hemisphere": "Półkula",
+    "north": "Północna",
+    "south": "Południowa",
+    "useAstronomicCalendar": "Użyj kalendarza astronomicznego",
+    "useAstronomicCalendar help": "Pory roku zaczynają się w dniach równonocy i przesileń. W przeciwnym razie zaczynają się pierwszego dnia marca, czerwca, września i grudnia. Półkula jest używana tylko z kalendarzem astronomicznym, w przeciwnym razie obowiązują pory roku półkuli północnej."
 }

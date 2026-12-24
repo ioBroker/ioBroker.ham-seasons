@@ -13,7 +13,7 @@
 
 This adapter is based on homebridge-seasons plugin.
 
-![States](img/objects.png)
+There is one contact sensor for each season. The value of `Contact-Sensor-State` is 1 for the current season and 0 for the others.
 
 Read more about it here https://www.npmjs.com/package/homebridge-seasons
 
@@ -22,7 +22,7 @@ Of course we did not write the whole adapter only to detect the season of the ye
 You can do that with just a couple of JS lines:
 ```
 function calc() {
-    const season = Math.round(((new Date().getMonth() + 1) % 12) / 3);
+    const season = Math.floor(((new Date().getMonth() + 1) % 12) / 3);
     const names = ['winter', 'spring', 'summer', 'autumn'];
     setState('season', names[season], true);
 }
@@ -34,7 +34,19 @@ createState('season', () => {
 
 This adapter is prove of concept for homebridge wrapper.
 
+<!--
+	Placeholder for the next version (at the beginning of the line):
+	### **WORK IN PROGRESS**
+-->
+
 ## Changelog
+### **WORK IN PROGRESS**
+- (@Apollon77) BREAKING: Node.js 22 (>= 22.20), 24 or 26 is required, also js-controller >= 6.0.11 and Admin >= 7.6.17
+- (@Apollon77) BREAKING: Homebridge 2 (adapter ham 6) and homebridge-seasons 2 are used. There is one contact sensor for each season instead of the states with the number and the name of the season. The old states are not updated anymore and can be deleted.
+- (@Apollon77) The astronomic calendar can be selected in the settings. If you had set `calendar` to `astronomic` manually in the instance object, please select it again.
+- (@Apollon77) The settings dialog uses JsonConfig
+- (@Apollon77) Added the Ukrainian translation
+
 ### 1.2.2 (2022-09-15)
 * (Apollon77) update to latest ham version
 
