@@ -1,7 +1,7 @@
 {
     "hemisphere": "Erdhalbkugel",
-    "north": "Nord",
-    "south": "Süd",
+    "north": "Nordhalbkugel",
+    "south": "Südhalbkugel",
     "useAstronomicCalendar": "Astronomischen Kalender verwenden",
     "useAstronomicCalendar help": "Die Jahreszeiten beginnen am 20. März, 21. Juni, 22. September und 21. Dezember (ungefähre Daten der Tagundnachtgleichen und Sonnenwenden). Sonst gelten die meteorologischen Jahreszeiten: Sie beginnen am ersten Tag im März, Juni, September und Dezember. Die Erdhalbkugel wird nur mit dem astronomischen Kalender verwendet, sonst gelten die Jahreszeiten der Nordhalbkugel."
 }

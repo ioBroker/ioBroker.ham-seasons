@@ -1,7 +1,7 @@
 {
     "hemisphere": "Hemisfério",
-    "north": "Norte",
-    "south": "Sul",
-    "useAstronomicCalendar": "Usar o calendário astronómico",
-    "useAstronomicCalendar help": "As estações começam nos equinócios e solstícios. Caso contrário, começam no primeiro dia de março, junho, setembro e dezembro. O hemisfério só é usado com o calendário astronómico; caso contrário, são usadas as estações do hemisfério norte."
+    "north": "Hemisfério Norte",
+    "south": "Hemisfério Sul",
+    "useAstronomicCalendar": "Usar o calendário astronômico",
+    "useAstronomicCalendar help": "As estações começam em 20 de março, 21 de junho, 22 de setembro e 21 de dezembro (datas aproximadas dos equinócios e solstícios). Caso contrário, são usadas as estações meteorológicas: elas começam no primeiro dia de março, junho, setembro e dezembro. O hemisfério só é usado com o calendário astronômico; caso contrário, são usadas as estações do Hemisfério Norte."
 }

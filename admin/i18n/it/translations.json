@@ -1,7 +1,7 @@
 {
     "hemisphere": "Emisfero",
-    "north": "Nord",
-    "south": "Sud",
-    "useAstronomicCalendar": "Usa il calendario astronomico",
-    "useAstronomicCalendar help": "Le stagioni iniziano con gli equinozi e i solstizi. Altrimenti iniziano il primo giorno di marzo, giugno, settembre e dicembre. L'emisfero viene usato solo con il calendario astronomico, altrimenti valgono le stagioni dell'emisfero nord."
+    "north": "Emisfero boreale",
+    "south": "Emisfero australe",
+    "useAstronomicCalendar": "Usare il calendario astronomico",
+    "useAstronomicCalendar help": "Le stagioni iniziano il 20 marzo, il 21 giugno, il 22 settembre e il 21 dicembre (date approssimative degli equinozi e dei solstizi). Altrimenti si usano le stagioni meteorologiche, che iniziano il primo giorno di marzo, giugno, settembre e dicembre. L'emisfero viene usato solo con il calendario astronomico, altrimenti valgono le stagioni dell'emisfero boreale."
 }
