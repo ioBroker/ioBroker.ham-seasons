@@ -41,7 +41,7 @@ This adapter is prove of concept for homebridge wrapper.
 
 ## Changelog
 ### **WORK IN PROGRESS**
-- (@Apollon77) Revised the texts of the settings dialog, and replaced the translations in all languages with reviewed translations
+- (@Apollon77) Revised all texts and the translations
 
 ### 2.0.0 (2026-12-24)
 - (@Apollon77) BREAKING: Node.js 22 (>= 22.20), 24 or 26 is required, also js-controller >= 6.0.11 and Admin >= 7.6.17
