@@ -1,7 +1,7 @@
 {
     "hemisphere": "Półkula",
-    "north": "Północna",
-    "south": "Południowa",
-    "useAstronomicCalendar": "Użyj kalendarza astronomicznego",
-    "useAstronomicCalendar help": "Pory roku zaczynają się w dniach równonocy i przesileń. W przeciwnym razie zaczynają się pierwszego dnia marca, czerwca, września i grudnia. Półkula jest używana tylko z kalendarzem astronomicznym, w przeciwnym razie obowiązują pory roku półkuli północnej."
+    "north": "Półkula północna",
+    "south": "Półkula południowa",
+    "useAstronomicCalendar": "Używanie kalendarza astronomicznego",
+    "useAstronomicCalendar help": "Pory roku zaczynają się 20 marca, 21 czerwca, 22 września i 21 grudnia (przybliżone daty równonocy i przesileń). W przeciwnym razie używane są meteorologiczne pory roku: zaczynają się pierwszego dnia marca, czerwca, września i grudnia. Półkula jest używana tylko z kalendarzem astronomicznym, w przeciwnym razie obowiązują pory roku półkuli północnej."
 }
